@@ -1,108 +1,98 @@
-<h1 align="center">👋 Hey, I'm Ahmad Ali</h1>
-<h3 align="center">Software Developer — Game Dev | AI | Full Stack</h3>
+<h1 align="center">Ahmad Ali</h1>
+<h3 align="center">Software Engineer | Full-Stack Development | Applied AI & Automation</h3>
 
 <p align="center">
-  <a href="mailto:ahmadshykh2015@gmail.com">📧 Email</a> •
-  <a href="https://linkedin.com/in/ahmad-ali-b781a21a5">🔗 LinkedIn</a> •
-  <a href="https://github.com/AhmadShykh">🐙 GitHub</a>
+  <a href="mailto:ahmadshykh2015@gmail.com">Email</a> ·
+  <a href="https://linkedin.com/in/ahmad-ali-b781a21a5">LinkedIn</a> ·
+  <a href="https://github.com/AhmadShykh">GitHub</a>
+</p>
+
+<p align="center">
+  Building reliable software, integrating intelligent systems, and turning complex workflows into practical products.
 </p>
 
 ---
 
-## 🚀 About Me  
-I’m a **Software Developer** passionate about building **games**, **AI-driven systems**, and **full-stack applications**.  
-I enjoy solving complex problems, creating immersive game experiences, and developing useful real-world tools.
+## About Me
 
-💡 *“Build fast, learn fast, ship fast.”*  
+I'm a Software Engineer at **InfiniteKnob**, working on full-stack products, third-party integrations, real-time communication, and AI-enabled application workflows.
 
----
+My work spans production web applications, backend services, API integrations, cloud infrastructure, and applied AI. I also use AI-assisted development and agent workflows to work effectively across languages, frameworks, and codebases—focusing on sound engineering, maintainability, and outcomes rather than any single programming language.
 
-## 💼 Experience  
-### **Software Developer - InfiniteKnob** *(2025 – Present)*  
-- Building custom products with **ASP .NET + React**  
-- Working with **Meta APIs**, webhooks & automation workflows  
+- **Current role:** Software Engineer at InfiniteKnob
+- **Education:** B.S. Computer Science, FAST-NUCES
+- **Focus areas:** Full-stack engineering, AI/LLM applications, automation, integrations, and DevOps
+- **Currently exploring:** Model Context Protocol (MCP), agentic workflows, and practical AI automation
 
-### **Software Developer Intern - TechLogix** *(2025)*  
-- Built a **RAG-based chatbot** for enterprise SQL data (TMX database)  
-- Worked on NLP tasks and automation solutions  
+## Experience
 
-### **SolutionInn - Software Engineer Intern** *(2025)*  
-- Built multiplayer-ready game systems  
-- Followed industry-standard Unity architecture  
+### Software Engineer — InfiniteKnob
+*July 2025 – Present · Lahore, Pakistan*
 
-### **Game Developer Intern - Rift Games** *(2024)*  
-- Built multiplayer-ready game systems  
-- Followed industry-standard Unity architecture  
+- Developing and maintaining full-stack features for **Mirrorleap**, an omnichannel conversation management platform.
+- Working across frontend workflows and backend services, including real-time updates, caching, inbox filtering, and performance improvements.
+- Integrating **Model Context Protocol (MCP)** to make application capabilities accessible to AI agents.
+- Building and maintaining integrations across messaging platforms and communication services, including real-time audio/video calling.
 
----
+### Software Development Intern — TechLogix
+*March 2025 – June 2025 · Lahore, Pakistan*
 
-## 🧩 Featured Projects  
+- Built a **retrieval-augmented generation (RAG) chatbot** using ChatGPT, LangChain, and ChromaDB.
+- Worked on natural-language-to-database workflows, information retrieval, and contextual responses.
 
-### 🔹 **AI Phone Chat Agent**  
-Twilio + UltraVox + n8n pipeline for real-time automated phone conversations.
+## Selected Projects
 
-### 🔹 **SQL Database LLM Agent**  
-An AI system that queries **any SQL database** using retrieval-augmented generation.
+### [Mirrorleap — Omnichannel Communication Platform](https://app.mirrorleap.net)
+*Professional work at InfiniteKnob*
 
-### 🔹 **Tech For You (FYP)**  
-A vulnerability detection platform using **MERN + Docker + C++ scanning tools**.  
-➡ GitHub: https://github.com/AhmadShykh/fyp
+A unified messaging platform connecting **WhatsApp, Instagram, Facebook, Threads, and Telegram**. Contributed to authentication, webhooks, real-time messaging, backend services, and **WebRTC audio/video calling** with STUN/TURN, ICE, call negotiation, notifications, and call controls.
 
-### 🔹 **Studocu Clone (Android)**  
-A complete notes-sharing app built using **Java (Android Studio)**.  
-➡ GitHub: https://github.com/AhmadShykh/Studocu-Clone
+**Technologies:** React · .NET · MySQL · Meta Graph API · Telegram Bot API · SignalR · WebRTC
 
-### 🎮 **Games I Built**
+### [Tech For You — Website Security Assessment](https://github.com/AhmadShykh/fyp)
+A website security assessment platform developed as a final-year project. Built backend components for automated scanning with **OWASP ZAP, Metasploit, and Nmap**, with **Mistral** generating readable vulnerability reports.
 
-#### 🎯 Guide The Bullet  
-Hyper-casual shooting game developed for Mindstorm Winter Challenge.  
-➡ GitHub: https://github.com/AhmadShykh/GuideTheBullet
+**Technologies:** C++ · Python · Docker · OWASP ZAP · Metasploit · Nmap · Mistral
 
-#### 🔍 Spot The Difference  
-Client project using **Unity + C# + OpenCV** for image difference detection.  
-➡ GitHub: https://github.com/AhmadShykh/SpotTheDifference
+### [Smart Task Manager](https://github.com/AhmadShykh/Smart-Task-Manager)
+An Android productivity app for organizing tasks, categories, due dates, and reminders, with Google sign-in and local data management.
 
-#### ♟ Chess Game (WinForms C#)  
-Complete chess implementation with move validation and desktop UI.
+**Technologies:** Kotlin · Jetpack Compose · Firebase Authentication · Room · MVVM
 
----
+### [AI Chatbot](https://github.com/AhmadShykh/AI_ChatBot)
+A web-based chatbot with a React frontend and Flask backend, using a PyTorch deep-learning model and NLP preprocessing to generate responses.
 
-## 🛠 Tech Stack  
+**Technologies:** React · Flask · Python · PyTorch · NLTK
 
-### **Languages**
-`C#` `Java` `JavaScript` `Python` `SQL` `HTML` `CSS`
+### [Studocu Clone — Android App](https://github.com/AhmadShykh/Studocu-Clone)
+An Android study-material sharing application inspired by document and notes-sharing platforms.
 
-### **Frameworks**
-`.NET` `Node.js` `Express.js` `React`  
+### Additional AI Projects
 
-### **Tools & Platforms**
-`Docker` `Linux` `Firebase` `Git` `Twilio` `OpenCV` `n8n`
+- **AI Phone Chat Agent:** Automated phone conversations by connecting Twilio and Ultravox through n8n workflows.
+- **SQL Database LLM Agent:** An LLM-based workflow using embeddings and Pinecone vector search to retrieve relevant database context.
 
-### **Game Engines**
-`Unity` `Unreal Engine` `Processing`
+## Technical Focus
 
----
+| Area | Technologies & Practices |
+|---|---|
+| **Full-Stack Engineering** | React, .NET, ASP.NET Core, Node.js, REST APIs, Entity Framework |
+| **AI & LLM Applications** | LLMs, RAG, LangChain, ChromaDB, Pinecone, OpenAI API, agent workflows |
+| **Integrations & Real-Time Systems** | Meta Graph API, Telegram Bot API, SignalR, WebRTC, webhooks, MCP |
+| **DevOps & Infrastructure** | Docker, Linux, GitHub Actions, CI/CD, Nginx, Cloudflare, VPS, SSL/TLS |
+| **Data** | MySQL, PostgreSQL, MongoDB, SQL, vector search |
 
-## 🏆 Certifications
-- Supervised Machine Learning (Andrew Ng)  
-- HackerRank SQL (Intermediate)  
-- PhotoMath Freelancing Certificate  
+I use AI-assisted tools as part of my engineering workflow to explore unfamiliar technologies, accelerate implementation, debug effectively, and deliver maintainable solutions across different stacks.
 
----
+## Certifications
 
-## 📫 Contact  
-📧 **ahmadshykh2015@gmail.com**  
-📱 **0321-4669811**  
-🔗 **LinkedIn:** https://linkedin.com/in/ahmad-ali-b781a21a5  
-🐙 **GitHub:** https://github.com/AhmadShykh  
+- [Supervised Machine Learning: Regression and Classification](https://drive.google.com/file/d/1uPd0vMLFb2UonRRA6XY4AKk57lZQot-1/view?usp=sharing)
+- [HackerRank SQL (Intermediate)](https://drive.google.com/file/d/1A7Ir1gIUBaQSsvREf7iKN8Xqvc5iweag/view?usp=drive_link)
 
----
+## Get in Touch
 
-## ⭐ Fun Fact  
-I love building games, experimenting with AI agents, and creating systems that feel **alive**, **smart**, and **enjoyable**.
+I'm interested in building useful software, applied AI systems, and automation that solves real problems.
 
----
-
-<p align="center">
-  🚀 *Thanks for visiting my profile!*  
-</p>
+- **Email:** ahmadshykh2015@gmail.com
+- **LinkedIn:** [ahmad-ali-b781a21a5](https://linkedin.com/in/ahmad-ali-b781a21a5)
+- **GitHub:** [AhmadShykh](https://github.com/AhmadShykh)
